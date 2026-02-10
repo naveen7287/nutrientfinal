@@ -1,0 +1,7 @@
+{
+  "name": "NutriMate Streamlit",
+  "description": "An AI-powered food nutrition companion using Streamlit and Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
